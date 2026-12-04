@@ -431,6 +431,22 @@
     {
       "wxid": "wxu2_cc44f4222a4c3069206092cc4030949711375df0d43a41c644870f18d1402dda",
       "enabled": true,
+      "expires_at": "2027-02-02",
+      "plan_months": 1,
+      "total_months": 2,
+      "note": ""
+    },
+    {
+      "wxid": "wxu2_710e966417eff8fca57de6d1774d64cda891593f329700ccdd37015ff5229424",
+      "enabled": true,
+      "expires_at": "2027-12-04",
+      "plan_months": 0,
+      "total_months": 0,
+      "note": ""
+    },
+    {
+      "wxid": "wxu2_dbd2b930096fd4f5fe57ff431bfd4034f4ce4f62a7233fd2bacd2ef5c715faaf",
+      "enabled": true,
       "expires_at": "2027-01-03",
       "plan_months": 1,
       "total_months": 1,
