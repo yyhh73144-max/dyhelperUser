@@ -483,6 +483,14 @@
       "plan_months": 1,
       "total_months": 1,
       "note": "wanjil"
+    },
+    {
+      "wxid": "wxu2_160ddf438f05ee02c557a1d920fdda5bb2fa3b394249ae42937f7f5206e59c04",
+      "enabled": true,
+      "expires_at": "2027-03-06",
+      "plan_months": 3,
+      "total_months": 3,
+      "note": ""
     }
   ],
   "plans": {
