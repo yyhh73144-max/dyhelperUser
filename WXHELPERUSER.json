@@ -539,6 +539,14 @@
       "plan_months": 3,
       "total_months": 3,
       "note": ""
+    },
+    {
+      "wxid": "wxu2_03195d7cf6496477b7699be444b7d92616eace7cd007acd413bc580931ce7503",
+      "enabled": true,
+      "expires_at": "2027-01-05",
+      "plan_months": 1,
+      "total_months": 1,
+      "note": ""
     }
   ],
   "plans": {
