@@ -8193,10 +8193,6 @@
     {
       "uid": "3345bedeee0f428451f1cde305e2fb0b",
       "expire": "2029-12-31"
-    },
-    {
-      "uid": "ac7c1d34895e39681db40d585779d154",
-      "expire": "2029-12-31"
     }
   ],
   "uid_encoding": "md5"
