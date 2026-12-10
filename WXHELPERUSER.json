@@ -631,9 +631,9 @@
     {
       "wxid": "wxu2_1cc4eda665c6899478e7641fec5a53ec312096709546d46f4a7fcca3693d8269",
       "enabled": true,
-      "expires_at": "2026-12-11",
-      "plan_months": 1,
-      "total_months": 1,
+      "expires_at": "2027-03-11",
+      "plan_months": 3,
+      "total_months": 4,
       "note": "试用"
     },
     {
@@ -666,6 +666,14 @@
       "expires_at": "2027-01-09",
       "plan_months": 1,
       "total_months": 1,
+      "note": ""
+    },
+    {
+      "wxid": "wxu2_e539981eab739f94634ed286bd4c4eca203a58e7ca3655fbe24bdd57a67bfcaa",
+      "enabled": true,
+      "expires_at": "2027-06-08",
+      "plan_months": 6,
+      "total_months": 6,
       "note": ""
     }
   ],
