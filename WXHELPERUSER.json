@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2026-12-10",
+  "version": "2026-12-11",
   "algorithm": "HMAC-SHA256/native-package-signature-key/v2",
   "description": "WXHelper",
   "users": [
@@ -696,6 +696,22 @@
       "wxid": "wxu2_49a0b11600d95cacccb2d1885c02b1ff55a1bf91668429f65d602eff30e45438",
       "enabled": true,
       "expires_at": "2027-06-08",
+      "plan_months": 6,
+      "total_months": 6,
+      "note": ""
+    },
+    {
+      "wxid": "wxu2_a9e3a1763240da32de7a33562e160c92e5507e741923f624c942b836a535d5eb",
+      "enabled": true,
+      "expires_at": "2027-01-10",
+      "plan_months": 1,
+      "total_months": 1,
+      "note": ""
+    },
+    {
+      "wxid": "wxu2_5e967b306ee91231aeb653e47e43585e9f87dbc3d3b8711047e5a7705d6feae3",
+      "enabled": true,
+      "expires_at": "2027-06-09",
       "plan_months": 6,
       "total_months": 6,
       "note": ""
