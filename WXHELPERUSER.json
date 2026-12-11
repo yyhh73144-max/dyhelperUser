@@ -655,9 +655,9 @@
     {
       "wxid": "wxu2_bb677a7dddea4c79e38cd74fff6bad07cf0edc8c116383addb0258089c2caf33",
       "enabled": true,
-      "expires_at": "2026-12-12",
-      "plan_months": 0,
-      "total_months": 0,
+      "expires_at": "2027-03-12",
+      "plan_months": 3,
+      "total_months": 3,
       "note": "试用"
     },
     {
