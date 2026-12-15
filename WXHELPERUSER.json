@@ -907,6 +907,14 @@
       "plan_months": 6,
       "total_months": 6,
       "note": ""
+    },
+    {
+      "wxid": "wxu2_b8691a20e3bd7d58563878e05744f6793ee6a07ad89441cce688a751f7b780b3",
+      "enabled": true,
+      "expires_at": "2027-03-15",
+      "plan_months": 3,
+      "total_months": 3,
+      "note": ""
     }
   ],
   "plans": {
