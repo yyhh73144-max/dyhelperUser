@@ -909,11 +909,11 @@
       "note": ""
     },
     {
-      "wxid": "wxu2_b8691a20e3bd7d58563878e05744f6793ee6a07ad89441cce688a751f7b780b3",
+      "wxid": "wxu2_3a5be4162681f207cb0dfa74db74bac64aff06cae800f28a85e06a345f0a52ad",
       "enabled": true,
-      "expires_at": "2027-03-15",
-      "plan_months": 3,
-      "total_months": 3,
+      "expires_at": "2027-01-14",
+      "plan_months": 1,
+      "total_months": 1,
       "note": ""
     }
   ],
