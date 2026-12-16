@@ -933,12 +933,12 @@
       "note": ""
     },
     {
-      "wxid": "wxu2_2d05b1db9b7dfa6313c9c351f9e8f3a79b644e8ba92a3f46dbafbd1e9ae0a3f5",
+      "wxid": "wxu2_b8691a20e3bd7d58563878e05744f6793ee6a07ad89441cce688a751f7b780b3",
       "enabled": true,
-      "expires_at": "2026-12-19",
-      "plan_months": 0,
-      "total_months": 0,
-      "note": "试用"
+      "expires_at": "2027-03-16",
+      "plan_months": 3,
+      "total_months": 3,
+      "note": ""
     }
   ],
   "plans": {
