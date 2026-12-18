@@ -637,22 +637,6 @@
       "note": ""
     },
     {
-      "wxid": "wxu2_d3a440b767f15b083b9fab25f1a0c741038189d26373025dc69d16963c04bfe2",
-      "enabled": true,
-      "expires_at": "2026-12-17",
-      "plan_months": 1,
-      "total_months": 2,
-      "note": "试用"
-    },
-    {
-      "wxid": "wxu2_6c03bd8e3714dce713f9167ba43ac6ae6a73ab315b61d6eefc545d7c9164c699",
-      "enabled": true,
-      "expires_at": "2026-12-11",
-      "plan_months": 1,
-      "total_months": 1,
-      "note": "试用"
-    },
-    {
       "wxid": "wxu2_bb677a7dddea4c79e38cd74fff6bad07cf0edc8c116383addb0258089c2caf33",
       "enabled": true,
       "expires_at": "2027-03-12",
@@ -741,14 +725,6 @@
       "note": ""
     },
     {
-      "wxid": "wxu2_9fb44e1a8c81e079b231ae57fe7ebdced2a816b3891427bce6f801a87e35b1ab",
-      "enabled": true,
-      "expires_at": "2026-12-15",
-      "plan_months": 0,
-      "total_months": 0,
-      "note": "试用"
-    },
-    {
       "wxid": "wxu2_9ed515e4f9aebee2deadc8879668808a73a6a8eb11fc431994ec4509d742530c",
       "enabled": true,
       "expires_at": "2027-03-12",
@@ -819,14 +795,6 @@
       "plan_months": 1,
       "total_months": 1,
       "note": ""
-    },
-    {
-      "wxid": "wxu2_22e8c44246be7b0a4afb541db6260c5cceb861f2a86acc2ef14ce7b66c43c5a8",
-      "enabled": true,
-      "expires_at": "2026-12-17",
-      "plan_months": 0,
-      "total_months": 0,
-      "note": "试用"
     },
     {
       "wxid": "wxu2_807900639e083ec90e17cd5bf2f9d663371dd1eef14d5ef76a65eab17e679ad7",
