@@ -1069,6 +1069,14 @@
       "note": ""
     },
     {
+      "wxid": "wxu2_2a9f29433315759e8824356dbb6f1d15afcdd935d808eea9a81afd79a3043d6e",
+      "enabled": true,
+      "expires_at": "2026-12-23",
+      "plan_months": 0,
+      "total_months": 0,
+      "note": "试用"
+    },
+    {
       "wxid": "wxu2_7b40d78717260bb288ed31b5be546d95fadd295fa2686486c39131ef338f4906",
       "enabled": true,
       "expires_at": "2026-12-23",
