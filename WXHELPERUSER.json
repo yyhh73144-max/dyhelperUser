@@ -1107,6 +1107,14 @@
       "plan_months": 0,
       "total_months": 0,
       "note": "试用"
+    },
+    {
+      "wxid": "wxu2_f8a5d59976ba180117607655ddd3770b0410bb013ac6ed1341d941c6892502d2",
+      "enabled": true,
+      "expires_at": "2027-01-19",
+      "plan_months": 1,
+      "total_months": 1,
+      "note": "内测"
     }
   ],
   "plans": {
