@@ -1277,6 +1277,14 @@
       "note": ""
     },
     {
+      "wxid": "wxu2_6b4e10325f84b62fce2b8955b9694630aba20b43990f6ad3b54c0f67ce957066",
+      "enabled": true,
+      "expires_at": "2027-03-24",
+      "plan_months": 3,
+      "total_months": 3,
+      "note": ""
+    },
+    {
       "wxid": "wxu2_30ff9758568dbc0f4279523b1e2e19f2caaa02c1db7890cecc4a3f576ff7d14d",
       "enabled": true,
       "expires_at": "2027-03-24",
