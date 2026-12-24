@@ -1,11 +1,11 @@
 {
-  "version": 1,
+  "version": 2,
   "updatedAt": "2026-12-24",
   "bundlePath": "cloud_bubbles/bubble_pack_all.enc",
   "bundleSizeBytes": 827023,
-  "bundleSha256": "e1d67dec0132e46fb87f0c814fbf15eca72a9dbaafa4ab6a46c50861290d21dd",
-  "encryption": "AES-256-GCM",
-  "sourceNotice": "以下气泡图片由用户上传提供，通过镜像源加密分发，仅作个人交流美化使用。",
+  "bundleSha256": "46a3ee3b88a4af27a8f33830812756df28cb2e1f5ffd66766a149b5e7ea05e04",
+  "encryption": "AES-256-GCM (正式版签名派生)",
+  "sourceNotice": "以下气泡图片由用户上传提供，经正式版应用签名加密与镜像源分发，仅作个人交流美化使用。",
   "packs": [
     {
       "id": "blue_edge",
