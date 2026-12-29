@@ -1423,10 +1423,10 @@
     {
       "wxid": "wxu2_ad426a58772b4384e29ead991c3625a77d183bf5a25fe62397bc8d575a9fc03b",
       "enabled": true,
-      "expires_at": "2026-12-31",
-      "plan_months": 0,
-      "total_months": 0,
-      "note": "试用"
+      "expires_at": "2027-06-29",
+      "plan_months": 6,
+      "total_months": 6,
+      "note": "6个月"
     },
     {
       "wxid": "wxu2_86fd04c2507f19d32f6aa43bd8f89dfeac602651434bc5d1489a335a70f96f09",
