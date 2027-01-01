@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "engine": "ncnn",
+  "totalBytes": 9057465,
+  "embeddingDim": 128,
+  "fasScales": [
+    2.7,
+    4.0
+  ],
+  "files": [
+    {
+      "role": "det_param",
+      "name": "scrfd_500m_kps-opt2.param",
+      "path": "cloud_face/scrfd_500m_kps-opt2.param",
+      "sizeBytes": 7236,
+      "sha256": "a8ffd0389abc697473128aa21068cd721dbd220c44f0f3c13b3c2ff8db4249ab"
+    },
+    {
+      "role": "det_bin",
+      "name": "scrfd_500m_kps-opt2.bin",
+      "path": "cloud_face/scrfd_500m_kps-opt2.bin",
+      "sizeBytes": 1263560,
+      "sha256": "f4e0d6223248972721d2e3de1431212167ce0e7fd7cb57e297c5b3223f3c89eb"
+    },
+    {
+      "role": "fas1_param",
+      "name": "fas_model_1.param",
+      "path": "cloud_face/fas_model_1.param",
+      "sizeBytes": 19226,
+      "sha256": "88d3202267126ba3733ac4b606830d125fa0089449173b38b333dd15d4cef8d2"
+    },
+    {
+      "role": "fas1_bin",
+      "name": "fas_model_1.bin",
+      "path": "cloud_face/fas_model_1.bin",
+      "sizeBytes": 1821388,
+      "sha256": "60ba49675c24bc3533ccdc997499389955d3c8f7a9244ecee8bce929eea23509"
+    },
+    {
+      "role": "fas2_param",
+      "name": "fas_model_2.param",
+      "path": "cloud_face/fas_model_2.param",
+      "sizeBytes": 21459,
+      "sha256": "bfb10dec01036d2515779e604b00b7311e9a67d0777a8c43974f5e9735cd27b0"
+    },
+    {
+      "role": "fas2_bin",
+      "name": "fas_model_2.bin",
+      "path": "cloud_face/fas_model_2.bin",
+      "sizeBytes": 1812716,
+      "sha256": "03318b9102e16321f171bf308609ce070d1c2d715c6b9213cdde4e0748a4421a"
+    },
+    {
+      "role": "rec_param",
+      "name": "mobilefacenet.param",
+      "path": "cloud_face/mobilefacenet.param",
+      "sizeBytes": 20288,
+      "sha256": "dfea20c1a5c2adef2126296f42771ecf33bfa9a50cbe0f7ca8864c7bd1a4bbeb"
+    },
+    {
+      "role": "rec_bin",
+      "name": "mobilefacenet.bin",
+      "path": "cloud_face/mobilefacenet.bin",
+      "sizeBytes": 4091592,
+      "sha256": "9638dcfee63785b87a5ab0b0ed9f9dffe93e4b3718e5ea1b537dd5243a661b87"
+    }
+  ]
+}
