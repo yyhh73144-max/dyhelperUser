@@ -1,11 +1,12 @@
 {
-  "version": 1,
+  "version": 2,
   "engine": "ncnn",
-  "totalBytes": 9057465,
+  "totalBytes": 14077581,
   "embeddingDim": 128,
   "fasScales": [
     2.7,
-    4.0
+    4.0,
+    1.5
   ],
   "files": [
     {
@@ -49,6 +50,20 @@
       "path": "cloud_face/fas_model_2.bin",
       "sizeBytes": 1812716,
       "sha256": "03318b9102e16321f171bf308609ce070d1c2d715c6b9213cdde4e0748a4421a"
+    },
+    {
+      "role": "fas3_param",
+      "name": "fas_model_3.param",
+      "path": "cloud_face/fas_model_3.param",
+      "sizeBytes": 6800,
+      "sha256": "9017c9fa39de980ca88c4764641488c6480ec072fe1b494a8a4ab2ddb9b20129"
+    },
+    {
+      "role": "fas3_bin",
+      "name": "fas_model_3.bin",
+      "path": "cloud_face/fas_model_3.bin",
+      "sizeBytes": 5013316,
+      "sha256": "ba4a16f58254c3854ce5dbca593b194a669be9811e7e66506da0b5d4bf3977de"
     },
     {
       "role": "rec_param",
