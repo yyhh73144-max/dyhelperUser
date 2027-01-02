@@ -1547,6 +1547,14 @@
       "plan_months": 0,
       "total_months": 0,
       "note": "试用3天"
+    },
+    {
+      "wxid": "wxu2_fb3ff03deb69da2106aae4725ee6920ac819535bdcdc9f1e929a2222f993811b",
+      "enabled": true,
+      "expires_at": "2027-01-05",
+      "plan_months": 0,
+      "total_months": 0,
+      "note": "试用3天"
     }
   ],
   "plans": {
